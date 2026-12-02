@@ -21,6 +21,12 @@ $header-bg: #f7f4ee;
   @media (max-width: 600px) { padding-inline: 20px; }
 }
 
+// Bulmas regler fra 1216 px har højere specificitet (:not() tæller som en klasse),
+// så samme selector er nødvendig for at holde 1244 px på alle bredder
+.container:not(.is-max-tablet):not(.is-max-desktop):not(.is-max-widescreen) {
+  max-width: 1244px;
+}
+
 .site-header {
   position: sticky; top: 0; z-index: 30;
   border-top: 6px solid #E8622C;
