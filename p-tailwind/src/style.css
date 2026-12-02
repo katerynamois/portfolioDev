@@ -60,6 +60,7 @@
 }
 
 @layer base {
+  /* så ankerlinks ikke gemmer sig under den sticky header */
   html { scroll-padding-top: 96px; }
 }
 
