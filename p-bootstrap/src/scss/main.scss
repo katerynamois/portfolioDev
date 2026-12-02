@@ -9,8 +9,9 @@ $border-color: rgba(20, 33, 61, 0.14);
 // Samme breakpoint som originalen (860px): md starter ved 861px
 $grid-breakpoints: (xs: 0, sm: 576px, md: 861px, lg: 992px, xl: 1200px, xxl: 1400px);
 
-// Container: max 1244px bred, 32px luft i hver side
-$container-max-widths: (sm: 1244px, md: 1244px, lg: 1244px, xl: 1244px, xxl: 1244px);
+// Container: max 1244px bred fra sm og op, 32px luft i hver side
+// (Bootstrap kræver stigende værdier, så én værdi er nok – den gælder også større skærme)
+$container-max-widths: (sm: 1244px);
 $container-padding-x: 4rem;
 
 // Navbar
